@@ -10,8 +10,8 @@
   ],
   "dependencies": {},
   "devDependencies": {
-    "@nx/js": "24.0.0",
-    "@nx/workspace": "24.0.0",
-    "nx": "24.0.0"
+    "@nx/js": "24.1.0",
+    "@nx/workspace": "24.1.0",
+    "nx": "24.1.0"
   }
 }
